@@ -10,3 +10,11 @@ A 16-bit arithmetic logic unit designed in Verilog and verified with testbenches
 - `alu16.vcd`, `alu_demo.vcd`: simulation waveforms (open in GTKWave)
 
 ## How to run
+
+## Simulation waveform
+
+![ALU waveform](images/alu_waveform.png)
+
+## Layout
+
+![ALU layout](images/alu_layout.png)
